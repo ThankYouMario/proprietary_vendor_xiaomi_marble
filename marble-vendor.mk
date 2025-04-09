@@ -1035,12 +1035,17 @@ PRODUCT_PACKAGES += \
     libvidhance_ldc \
     libvidhance_stabilizer \
     libvidhance_super_stabilization \
+    libxlog \
     libxmi_hdr_checker \
     libxmi_high_dynamic_range \
     libxmi_slow_motion_mein \
     libxmi_slow_motion_triger \
+    libasphere \
+    libmisoundfx \
     libqcompostprocbundle \
     libqcomvisualizer \
+    libqcomvoiceprocessing \
+    libshoebox \
     libvolumelistener \
     vendor.qti.hardware.AGMIPC@1.0-impl \
     vendor.qti.hardware.camera.aon@1.0-service-impl \
