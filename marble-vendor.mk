@@ -988,7 +988,6 @@ PRODUCT_PACKAGES += \
     libopencv3a \
     libopestriping \
     libos \
-    libpalclient \
     libpaperMode \
     libqll \
     libqll10 \
